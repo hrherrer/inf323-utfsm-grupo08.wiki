@@ -12,6 +12,12 @@ Reemplazar los servidores NTP por defecto por los siguientes:
  server 3.south-america.pool.ntp.org iburst
  ```
 
+Por temas de seguridad, también se deben agregar las opciones **noquery kod limited** a la linea restrict. Queda así:
+```
+restrict default nomodify notrap nopeer noaquery kod limited
+``
+
+
 Una vez que se guardan los cambios, se debe reiniciar el servicio:
 ```
 systemctl restart ntpd
