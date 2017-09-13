@@ -15,7 +15,7 @@ Reemplazar los servidores NTP por defecto por los siguientes:
 Por temas de seguridad, también se deben agregar las opciones **noquery kod limited** a la linea restrict, quedando de la siguiente manera:
 ```
 restrict default nomodify notrap nopeer noaquery kod limited
-``
+```
 
 
 Una vez que se guardan los cambios, se debe reiniciar el servicio:
