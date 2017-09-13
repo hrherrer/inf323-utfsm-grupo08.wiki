@@ -17,7 +17,7 @@ Una vez que se guardan los cambios, se debe reiniciar el servicio:
 systemctl restart ntpd
 ```
 
-### Cambiar Zona Horaria:
+### Cambiar Zona Horaria:
 
 Utilizar el siguiente comando:
 ```
