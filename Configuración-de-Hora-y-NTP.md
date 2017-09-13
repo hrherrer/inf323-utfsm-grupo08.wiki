@@ -12,7 +12,7 @@ Reemplazar los servidores NTP por defecto por los siguientes:
  server 3.south-america.pool.ntp.org iburst
  ```
 
-Por temas de seguridad, también se deben agregar las opciones **noquery kod limited** a la linea restrict. Queda así:
+Por temas de seguridad, también se deben agregar las opciones **noquery kod limited** a la linea restrict, quedando de la siguiente manera:
 ```
 restrict default nomodify notrap nopeer noaquery kod limited
 ``
