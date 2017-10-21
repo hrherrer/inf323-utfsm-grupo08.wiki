@@ -26,5 +26,5 @@ Respuesta: <Completar>
 - pm.max_spare_servers
 - pm.max_requests
 
-##### Explicar definición y en que casos se usaría _Slowlog_
+##### Explicar definición y en que casos se usaría _Slowlog_
 Respuesta: <Completar>
