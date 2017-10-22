@@ -15,3 +15,22 @@ Una vez instalado, configuramos los servidores que se quieren configurar modific
 [servers]
 host1 ansible_ssh_host=10.10.15.207
 ```
+
+Luego, se configura el nombre de usuario con el cual se accederá a los hosts del grupo _servers_. Se crea el siguiente directorio:
+```
+sudo mkdir /etc/ansible/group_vars
+```
+Y luego se crea el archivo `servers`:
+```
+vim /etc/ansible/group_vars/servers
+```
+Y se rellena con lo siguiente:
+```
+---
+ansible_ssh_user: root
+```
+
+Para comprobar la conexión, se puede ejecutar el siguiente comando:
+```
+ansible -m ping all
+```
