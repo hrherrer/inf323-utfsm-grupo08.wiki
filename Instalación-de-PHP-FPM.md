@@ -16,15 +16,17 @@ sudo yum install --disablerepo=* --enablerepo=ius install php-fpm
 Respuesta: <Completar>
 
 ##### Definición de _Usuario_ y _Grupo_
-- Usuario (user): <Completar>
-- Grupo (group): <Completar>
+- Usuario (user): Corresponde al usuario UNIX de los procesos FPM.
+- Grupo (group): Corresponde al grupo UNIX de los procesos FPM
 
 ##### Definición y aspectos para calcular valores de las siguientes variables:
-- pm.max_children:
-- pm.start_servers
-- pm.min_spare_servers
-- pm.max_spare_servers
-- pm.max_requests
+- pm.max_children: 
+    - Cuando pm es estático: Corresponde al número de procesos a ser creados.
+    - Cuando pm es dinámico: Corresponde al número máximo de procesos a ser creados
+- pm.start_servers: Corresponde al número de procesos a ser creados al inicio.
+- pm.min_spare_servers: Corresponde al número mínimo de procesos libres en el servidor. (Válido solo cuando pm es dinámico)
+- pm.max_spare_servers: Corresponde al número máximo de procesos libres en el servidor. (Válido solo cuando pm es dinámico)
+- pm.max_requests: 
 
 ##### Explicar definición y en que casos se usaría _Slowlog_
 Respuesta: <Completar>
