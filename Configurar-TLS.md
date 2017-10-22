@@ -40,6 +40,7 @@ server {
     ## verify chain of trust of OCSP response using Root CA and Intermediate certs
     ssl_trusted_certificate /etc/nginx/conf.d/tls/chain.pem;
 
+    # TENGO DUDAS CON QUE PONER AQUI.
     # resolver <IP DNS resolver>;
 
     server_name  grupo08.mosorio.me;
