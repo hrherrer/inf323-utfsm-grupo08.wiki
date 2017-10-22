@@ -29,7 +29,9 @@ Respuesta: <Completar>
   
 - **pm.min_spare_servers**: Corresponde al número mínimo de procesos libres en el servidor. (Válido solo cuando pm es dinámico)
 - **pm.max_spare_servers**: Corresponde al número máximo de procesos libres en el servidor. (Válido solo cuando pm es dinámico)
+  Se recomienda definir los últimos 3 valores como 1/3 del valor de pm.max_children.
 - **pm.max_requests**: El número de solicitudes que debe ejecutar cada proceso antes de reaparecer.
+  Se recomienda definir números altos. Por ejemplo, 200.
 
 ##### Explicar definición y en que casos se usaría _Slowlog_
 - Es un archivo que registra las peticiones que se ejecutan lentamente. Es de utilidad para identificar scripts de ejecución lenta y/o detectar cuellos de botella. Va acompañado del valor _request_slowlog_timeout_, el cual define el tiempo que debe demorar una solicitud para ser registrada en el _slowlog_.
