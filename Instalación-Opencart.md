@@ -15,4 +15,9 @@ http://grupo08.mosorio.me/install/index.php
 
 # Seguir el instalador
 rm -rf /srv/www/opencart/install/
+
+setsebool -P httpd_unified 1
+cd /srv/www/opencart
+find . -type f -exec chmod 640 {} \;
+find . -type d -exec chmod 750 {} \;
 ```
