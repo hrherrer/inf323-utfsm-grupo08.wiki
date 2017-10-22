@@ -34,3 +34,8 @@ Para comprobar la conexión, se puede ejecutar el siguiente comando:
 ```
 ansible -m ping all
 ```
+
+# configuración del Playbook
+Para realizar al configuración se debe utilizar la estructura definida en el siguiente enlace:
+
+- [Playbooks Best Practices](http://docs.ansible.com/ansible/latest/playbooks_best_practices.html)
