@@ -26,6 +26,7 @@ Respuesta: <Completar>
     
   Puede ser calculada en base a la memoria RAM que posee el sistema. Si por ejemplo cada proceso hijo ocupa 85MB de RAM y nuestro sistema posee 8 gb, podriamos tener hasta un máximo de 72 procesos (6144MB/85MB = 72), entonces un valor adecuado podría ser pm.max_children = 70
 - **pm.start_servers**: Corresponde al número de procesos a ser creados al inicio.
+  
 - **pm.min_spare_servers**: Corresponde al número mínimo de procesos libres en el servidor. (Válido solo cuando pm es dinámico)
 - **pm.max_spare_servers**: Corresponde al número máximo de procesos libres en el servidor. (Válido solo cuando pm es dinámico)
 - **pm.max_requests**: El número de solicitudes que debe ejecutar cada proceso antes de reaparecer.
