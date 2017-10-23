@@ -13,7 +13,10 @@ sudo yum install --disablerepo=* --enablerepo=ius install php-fpm
 # Conceptos
 
 ##### Definición y diferencia entre user _Unix socket_ o _TCP socket_
-Respuesta: <Completar>
+- **Unix socket**: Es un mecanismo de comunicación entre procesos que permite intercambio bidireccional de datos entre procesos corriendo en una misma máquina.
+- **TCP socket**: A diferencia de Unix socket, este permite comunicación entre procesos a traves de la red.
+
+**Unix socket** puede llegar a ser más rápido que **TCP socket** ya que no necesita hacer algunos chequeos u operaciones como el _routing_.
 
 ##### Definición de _Usuario_ y _Grupo_
 - Usuario (user): Corresponde al usuario UNIX de los procesos FPM.
