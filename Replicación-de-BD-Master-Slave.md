@@ -8,7 +8,12 @@ yum install percona-xtrabackup-24
 vim /etc/percona-server.conf.d/mysqld.cnf
 ```
 
-Agregar: `server_id=1` al final del archivo.
+Agregar al final del archivo:
+```
+server-id=1
+log-bin
+log-slave-updates
+```
 
 ```
 systemctl restart mysqld
@@ -38,8 +43,23 @@ systemctl stop mysqld
 mv /var/lib/mysql /root/mysqld_bak
 mv /root/datadir/<timestamp>/ /var/lib/mysql
 chown mysql:mysql /var/lib/mysql -R
+restorecon -Rv /var/lib/mysql
 vim /etc/percona-server.conf.d/mysqld.cnf
 ```
 
-Agregar: `server_id=2` al final del archivo.
+Agregar: `server-id=2` al final del archivo.
 
+En Master:
+
+```
+mysql -u root -p
+GRANT REPLICATION SLAVE ON *.* TO 'repl'@'10.10.15.207' IDENTIFIED BY 'SLAVE_PASS';
+
+firewall-cmd --zone=private --permanent --add-port=3306/tcp
+```
+
+En Slave:
+```
+firewall-cmd --permanent --add-port=3306/tcp
+systemctl restart mysqld
+```
