@@ -62,4 +62,17 @@ En Slave:
 ```
 firewall-cmd --permanent --add-port=3306/tcp
 systemctl restart mysqld
+cat /var/lib/mysql/xtrabackup_binlog_info # copiar output
+mysql -u root -p
+```
+
+```
+mysql> CHANGE MASTER TO
+       MASTER_HOST='10.10.15.250',
+       MASTER_USER='repl',
+       MASTER_PASSWORD='PASSWORD',
+       MASTER_LOG_FILE='PRIMERA PARTE OUTPUT',
+       MASTER_LOG_POS=SEGUNDA PARTE OUTPUT;
+
+mysql> START SLAVE;
 ```
