@@ -12,7 +12,7 @@ sudo yum install --disablerepo=* --enablerepo=ius install php-fpm
 
 # Conceptos
 
-##### Definición de _listen_ y diferencia entre user _Unix socket_ o _TCP socket_
+##### Definición y diferencia entre user _Unix socket_ o _TCP socket_
 Respuesta: <Completar>
 
 ##### Definición de _Usuario_ y _Grupo_
