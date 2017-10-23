@@ -1,6 +1,6 @@
 ### Configurar NTP Chileno:
 
-Ingresar al archivo `/etc/ntp.con`:
+Ingresar al archivo `/etc/ntp.conf`:
 ```
 sudo vim /etc/ntp.conf
 ```
