@@ -44,3 +44,22 @@ Finalmente, reiniciar el servicio:
 ```
 systemctl restart firewalld
 ```
+
+# Configurar imagen de Django
+- Ir al Dashboard de Jenkins y hacer clic en **Create new jobs**. Elegir un nombre y marcar la opción **Freestyle project**
+- Asegurarse de que la opción **Restrict where this project can be run** esté marcada y en **Label expression** escribir: **docker-agent**
+- Seleccionar el tipo de repositorio **git** y escribir la url del repo:
+    ```
+    https://github.com/hrherrer/inf323-utfsm-grupo08
+    ```
+- Hacer clic en el dropdown **Add build step** y seleccionar **Execute Shell*. En el campo de texto escribir:
+```
+ls
+docker info
+docker build -t hernanherreros/django-inf323-utfsm-grupo08:${BUILD_NUMBER} .
+docker tag hernanherreros/django-inf323-utfsm-grupo08:${BUILD_NUMBER} hernanherreros/django-inf323-utfsm-grupo08:latest
+docker images
+```
+- Guardar los cambios.
+
+Finalmente, en el dashboard de la tarea (*job*) hacer clic en **Build now**
