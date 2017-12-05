@@ -21,5 +21,15 @@ Instalar los siguientes plugins:
 - Seleccionar **Configure System**
 - Al final de la página, seleccionar **Add new cloud** y elegir **Docker**
 - Escribir **docker-agent** en el nombre
-- Escribir **unix:///var/run/docker.sock** en Docker Host URI
+- Escribir **tcp://172.17.0.1:2375** en Docker Host URI
 
+Luego hacer clic en el dropdown **Add Docker Template** y seleccionar **Docker template**. Luego:
+- En **Docker Image** escribir: **benhall/dind-jenkins-agent**
+- En **Labels** escribir: **docker-agent**
+- Dentro de **Launch Method** añadir las credenciales de jenkins:
+    - Username: **jenkins**
+    - Password: **jenkins**
+- Hacer clic en **Container Settings** y hacer lo siguiente:
+    - En **Volumes** escribir: **/var/run/docker.sock:/var/run/docker.sock**
+    - En **Port Bindings** escribir: **32770:22**
+- Guardar la configuración
