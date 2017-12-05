@@ -33,3 +33,14 @@ Luego hacer clic en el dropdown **Add Docker Template** y seleccionar **Docker t
     - En **Volumes** escribir: **/var/run/docker.sock:/var/run/docker.sock**
     - En **Port Bindings** escribir: **32770:22**
 - Guardar la configuración
+
+## Habilitar puertos
+Para habilitar los puertos usados en el paso anterior, se debe ejecutar el siguiente comando:
+```
+firewall-cmd --add-port=32770/tcp --add-port=2375/tcp --permanent
+```
+
+Finalmente, reiniciar el servicio:
+```
+systemctl restart firewalld
+```
