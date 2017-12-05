@@ -53,13 +53,14 @@ systemctl restart firewalld
     https://github.com/hrherrer/inf323-utfsm-grupo08
     ```
 - Hacer clic en el dropdown **Add build step** y seleccionar **Execute Shell*. En el campo de texto escribir:
-```
-ls
-docker info
-docker build -t hernanherreros/django-inf323-utfsm-grupo08:${BUILD_NUMBER} .
-docker tag hernanherreros/django-inf323-utfsm-grupo08:${BUILD_NUMBER} hernanherreros/django-inf323-utfsm-grupo08:latest
-docker images
-```
+    ```
+    ls
+    docker info
+    docker build -t hernanherreros/django-inf323-utfsm-grupo08:${BUILD_NUMBER} .
+    docker tag hernanherreros/django-inf323-utfsm-grupo08:${BUILD_NUMBER} hernanherreros/django-inf323-utfsm-
+    grupo08:latest
+    docker images
+    ```
 - Guardar los cambios.
 
 Finalmente, en el dashboard de la tarea (*job*) hacer clic en **Build now**
