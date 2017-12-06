@@ -1,3 +1,4 @@
+```
 version: "2"
 services:
   db:
@@ -30,3 +31,4 @@ services:
       - "8000:8000"
     depends_on:
       - db
+```
