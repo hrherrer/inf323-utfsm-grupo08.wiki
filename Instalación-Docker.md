@@ -17,7 +17,7 @@ Ejecutar el siguiente comando para instalar Docker:
 sudo yum install docker-ce
 ```
 
-Luego, por razones de rendimiento, se debe definir el *storage driver* a overlay. Para hacer esto se debe crear el archivo `daemon.json` en el directorio `/etc/docker/', el cual debe contener lo siguiente:
+Luego, por razones de rendimiento, se debe definir el *storage driver* a overlay. Para hacer esto se debe crear el archivo `daemon.json` en el directorio `/etc/docker/`, el cual debe contener lo siguiente:
 ```
 {
   "storage-driver": "overlay2",
